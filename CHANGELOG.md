@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.5.10](https://github.com/rak200/coding-standard-ts/compare/0.5.9...0.5.10) (2026-12-28)
+
+
+### Bug Fixes
+
+* **deps:** bump the runtime group with 5 updates ([#173](https://github.com/rak200/coding-standard-ts/issues/173)) ([ecf9f42](https://github.com/rak200/coding-standard-ts/commit/ecf9f428d60a295244b95e26a6a9ba5fbc9114cc))
+
 ## [0.5.9](https://github.com/rak200/coding-standard-ts/compare/0.5.8...0.5.9) (2026-12-25)
 
 
